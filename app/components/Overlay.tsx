@@ -37,7 +37,7 @@ export function Overlay() {
   const libRepos = otherRepos.filter((r) => !r.homepageUrl);
 
   return (
-    <div className="w-full text-zinc-900 dark:text-white p-10 font-sans pointer-events-auto relative">
+    <div className="w-full text-zinc-900 dark:text-white p-10 font-sans pointer-events-auto relative overflow-x-clip">
       {/* Language / Theme Toggles */}
       <div className="absolute top-10 right-10 z-50 flex gap-4">
         {mounted && (
