@@ -66,7 +66,7 @@ export function Overlay() {
 
       {/* Hero Section */}
       <section className="h-screen flex flex-col justify-center items-center text-center">
-        <h1 className="text-4xl sm:text-6xl lg:text-8xl font-black mb-4 tracking-tighter text-zinc-900 dark:text-white">
+        <h1 className="text-3xl min-[360px]:text-4xl sm:text-6xl lg:text-8xl font-black mb-4 tracking-tighter text-zinc-900 dark:text-white">
           {t("title")}
         </h1>
         <p className="text-lg sm:text-xl lg:text-2xl font-light tracking-[0.3em] sm:tracking-[0.5em] text-cyan-600 dark:text-cyan-300 animate-pulse">

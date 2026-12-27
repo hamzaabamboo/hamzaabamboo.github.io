@@ -9,7 +9,6 @@ export const siteMetadata: Metadata = {
   description,
   openGraph: {
     type: 'website',
-    url: '/',
     title,
     description,
     images: [{ url: '/og.jpg', width: 1200, height: 630 }]
