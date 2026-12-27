@@ -19,7 +19,7 @@ const HIGHLIGHTS = ["pazuru-pico", "aibou", "video-clipper"];
 
 export function Overlay() {
   const t = useTranslations("Overlay");
-  const { theme, setTheme } = useTheme();
+  const { resolvedTheme, setTheme } = useTheme();
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
@@ -42,10 +42,10 @@ export function Overlay() {
       <div className="absolute top-10 right-10 z-50 flex gap-4">
         {mounted && (
           <button
-            onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
+            onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
             className="px-4 py-2 bg-black/10 dark:bg-white/10 rounded-full backdrop-blur hover:bg-black/20 dark:hover:bg-white/20 uppercase text-xs tracking-widest border border-black/20 dark:border-white/20"
           >
-            {theme === "dark" ? "LIGHT MODE" : "DARK MODE"}
+            {resolvedTheme === "dark" ? "LIGHT MODE" : "DARK MODE"}
           </button>
         )}
         <div className="flex gap-2">
@@ -77,7 +77,7 @@ export function Overlay() {
 
       {/* Highlights Section */}
       <section className="min-h-screen py-20">
-        <h2 className="text-6xl font-bold mb-20 text-center uppercase tracking-widest text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-purple-600">
+        <h2 className="text-4xl sm:text-6xl font-bold mb-20 text-center uppercase tracking-widest text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-purple-600">
           {t("featured")}
         </h2>
         <div className="flex flex-col gap-32 max-w-6xl mx-auto">
