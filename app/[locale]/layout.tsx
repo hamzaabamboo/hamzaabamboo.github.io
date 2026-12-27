@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { siteMetadata } from "../site-metadata";
 import { Geist, Geist_Mono } from "next/font/google";
 import "../globals.css";
 import { Providers } from "../components/Providers";
@@ -16,10 +17,7 @@ const geistMono = Geist_Mono({
   subsets: ["latin"]
 });
 
-export const metadata: Metadata = {
-  title: "hamzaabamboo",
-  description: "Portfolio of hamzaabamboo - Games, Tools, and Web Applications"
-};
+export const metadata: Metadata = siteMetadata;
 
 export function generateStaticParams() {
   return [{ locale: "en" }, { locale: "ja" }];
